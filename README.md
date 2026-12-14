@@ -27,6 +27,7 @@ Sorted by sport.
 |---|---|---|
 | Multi-sport | Kaggle | Hosts a massive collection of free, public datasets across thousands of topics. |
 | NFL | [Pro Football Reference](https://www.pro-football-reference.com/) | Historical NFL data since 1967 — player statistics, all-time leaders, draft history, coaches. Updated weekly; some data paywalled. |
+| NFL | [NFLMeta](https://nflmeta.org/api-docs) | Live and historical scores, play-by-play, player stats and injury reports via REST. Free tier with API key, card verification and monthly limits. |
 | NFL | NFLSavant | CSV play-by-play data from 2013–2024, segmented by team, play, down, formation, and play type. |
 | NFL | NFL Play | CSV data covering the NFL combine, draft, and a range of performance metrics. |
 | College Football | Sports-Reference College Football | Historical CFB data since 1956 — statistics, Heisman winners, all-time leaders, bowl history. |
